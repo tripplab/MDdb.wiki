@@ -1,1 +1,1 @@
-CopyRight Biomolecular Diversity Lab (tripplab.com) 2018
+CopyRight Biomolecular Diversity Lab ([tripplab.com](tripplab.com)) 2018
